@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+node_modules/
+dist/
+.vite/
+benchmark-results/
+benchmark-results-smoke/
+.DS_Store
+.vscode/
+.idea/
